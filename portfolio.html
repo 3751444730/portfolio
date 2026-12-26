@@ -1,0 +1,228 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sarthak Herode's portfolio - Web Development, Cybersecurity and DSA projects.">
+
+    <title>Sarthak Herode | Portfolio</title>
+
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Sarthak.</a>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn" class="theme-btn"
+                aria-label="Switch to light theme">
+                ☀️
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home -->
+        <section id="home" class="hero reveal">
+            <p class="subtitle">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hi, I'm <span class="highlight">Sarthak Herode</span>
+            </h1>
+
+            <h2>
+                I'm interested in
+                <span id="typingText"></span>
+            </h2>
+
+            <p class="hero-description">
+                Computer Engineering Student | Web Developer | DSA Enthusiast
+            </p>
+
+            <a href="#projects" class="main-btn">Explore My Work</a>
+        </section>
+
+
+        <!-- Projects -->
+        <section id="projects" class="section reveal">
+
+            <h2>My Projects</h2>
+
+            <p class="section-description">
+                Here are some of the projects I have developed.
+            </p>
+
+            <div class="project-search">
+                <input
+                    type="search"
+                    id="projectSearch"
+                    placeholder="Search projects..."
+                    aria-label="Search projects"
+                >
+            </div>
+
+            <div class="project-container" id="projectContainer">
+
+                <a href="Game/game.html"
+                   class="project-card"
+                   data-name="rock paper scissor game javascript">
+
+                    <div class="project-icon" aria-hidden="true">🎮</div>
+                    <h3>Rock Paper Scissors</h3>
+                    <p>A browser-based game developed using HTML, CSS and JavaScript.</p>
+                    <span>View Project →</span>
+                </a>
+
+                <a href="image-preview/image.html"
+                   class="project-card"
+                   data-name="image preview javascript file reader">
+
+                    <div class="project-icon" aria-hidden="true">🖼️</div>
+                    <h3>Image Preview</h3>
+                    <p>A website that allows users to preview selected images.</p>
+                    <span>View Project →</span>
+                </a>
+
+                <a href="image/image.html"
+                   class="project-card"
+                   data-name="image preview image upload">
+
+                    <div class="project-icon" aria-hidden="true">📷</div>
+                    <h3>Image Preview Website</h3>
+                    <p>An interactive image upload and preview project.</p>
+                    <span>View Project →</span>
+                </a>
+
+            </div>
+
+            <p id="noResults" hidden>No projects found!</p>
+
+        </section>
+
+
+        <!-- About -->
+        <section id="about" class="section reveal">
+
+            <h2>About Me</h2>
+
+            <div class="about-card">
+                <p>
+                    Hello! I'm Sarthak Herode, a Computer Engineering
+                    student at Government College of Engineering, Yavatmal.
+                </p>
+
+                <p>
+                    I am passionate about Web Development and Cybersecurity.
+                    I also have a strong foundation in Data Structures
+                    and Algorithms (DSA).
+                </p>
+
+                <p>
+                    I enjoy learning new technologies, solving problems
+                    and building practical projects.
+                </p>
+            </div>
+
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>C</span>
+                <span>C++</span>
+                <span>C#</span>
+                <span>DSA</span>
+                <span>Cybersecurity</span>
+            </div>
+
+        </section>
+
+
+        <!-- Contact -->
+        <section id="contact" class="section reveal">
+
+            <h2>Contact Me</h2>
+
+            <p class="section-description">
+                Have a question or want to work together? Send me a message.
+            </p>
+
+            <div class="contact-card">
+
+                <p>
+                    Email:
+                    <a href="mailto:sarthakherode8@gmail.com">
+                        sarthakherode8@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    Phone:
+                    <a href="tel:+9195879800354">
+                        +91 95879800354
+                    </a>
+                </p>
+
+                <form id="contactForm">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name"
+                        placeholder="Enter your name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email"
+                        placeholder="Enter your email" required>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                        placeholder="Write your message..."
+                        rows="5" required></textarea>
+
+                    <button type="submit" class="main-btn">
+                        Send Message
+                    </button>
+
+                    <p id="formStatus" role="status"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sarthak Herode. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- Scroll to top -->
+    <button id="topBtn" aria-label="Scroll to top">
+        ↑
+    </button>
+
+    <script src="portfolio.js"></script>
+
+</body>
+</html>
